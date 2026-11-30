@@ -1,5 +1,12 @@
 # 로컬 RAG 기본 환경
 
+> **이 키트는 새 저장소 [local-rag](https://github.com/ParkYoungWoong/local-rag)로 옮겨 갔습니다.**
+>
+> - 여러 AI 도구(Claude Code, GitHub Copilot, Codex, Gemini CLI, Cursor, Claude Desktop)에서 쓰는 범용 라이브러리로 새로 만들었고, 명령 이름이 `rag`에서 `local-rag`로 바뀌었습니다.
+> - 터미널 한 줄 설치(질문형 또는 옵션 지정), AI 도구의 "설치해 줘"와 "추천 방식으로 설치해 줘", 영어/한글 안내, Word/PowerPoint/Excel/한글(hwpx)/PDF 문서, PC 사양에 맞는 임베딩 모델 추천, Claude Desktop용 MCP 서버를 지원합니다.
+> - 이 키트를 설치한 PC에 local-rag를 설치하면 키트를 그대로 넘겨받습니다. 컬렉션과 모델 설정은 복사하고, `rag` 명령, 스킬, 자동 승인 규칙은 `local-rag`의 것으로 바꾸며, 이 키트 폴더는 그대로 둡니다.
+> - 이 저장소는 강의와 글에서 쓰던 그대로 남겨 둡니다. 새로 설치한다면 [local-rag](https://github.com/ParkYoungWoong/local-rag)를 쓰세요.
+
 문서 폴더를 내 PC에서 RAG(검색 증강 생성)로 만들고, 어느 프로젝트에서든 AI에게 문서 내용을 물어볼 수 있게 하는 기본 환경입니다.
 PC마다 한 번 설치하면, 그다음부터는 프로젝트를 열고 AI에게 요청만 하면 됩니다.
 GitHub Copilot(VS Code, Copilot CLI), Claude Code, Codex처럼 스킬과 `AGENTS.md`를 읽는 AI 도구에서 같은 방법으로 씁니다.
